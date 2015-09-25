@@ -8,4 +8,5 @@ Welcome to the sislegis-app wiki!
 Criamos uma categoria de Logger para o sislegis chamada 'br.gov.mj.sislegis'. Para criá-la execute os seguintes comandos:
 
 `./jboss-cli.sh -c /subsystem=logging/file-handler=sislegisfile:add(level=INFO, file={"relative-to"=>"jboss.server.log.dir", "path"=>"sislegis.log"}, append=false, autoflush=true)
+
 ./jboss-cli.sh -c /subsystem=logging/logger=br.gov.mj.sislegis:add(use-parent-handlers=false,handlers=\["sislegisfile"\])`
