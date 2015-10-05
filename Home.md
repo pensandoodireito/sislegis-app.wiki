@@ -13,4 +13,4 @@ Criamos uma categoria de Logger para o sislegis chamada 'br.gov.mj.sislegis'. Pa
 
 No código java utilize:
 
-`Logger.getLogger("br.gov.mj.sislegis").log(Level.FINE, "Buscando dados da sessão do plenario");`
+`Logger.getLogger("sislegis").log(Level.FINE, "Buscando dados da sessão do plenario");`
