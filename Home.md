@@ -9,7 +9,7 @@ Criamos uma categoria de Logger para o sislegis chamada 'br.gov.mj.sislegis'. Pa
 
 `./jboss-cli.sh -c '/subsystem=logging/file-handler=sislegisfile:add(level=INFO, file={"relative-to"=>"jboss.server.log.dir", "path"=>"sislegis.log"}, append=false, autoflush=true)'`
 
-`./jboss-cli.sh -c /subsystem=logging/logger=sislegis:add(use-parent-handlers=false,handlers=\["sislegisfile"\])`
+`./jboss-cli.sh -c /subsystem=logging/logger=sislegis:add(use-parent-handlers=false)`
 
 No código java utilize:
 
