@@ -6,4 +6,5 @@ E o sislegisdb.postinstall.changelog.xml. Este executa as evoluções por sprint
 Em ambientes onde o Maven é executado com outro usuário do SO que não seja o sislegis, é necessário adicionar uma role com o nome deste usuário no Postgres. Exemplo, execução com usuário "vagrant":
 
 create role vagrant with login;
+
 grant sislegis to vagrant;
