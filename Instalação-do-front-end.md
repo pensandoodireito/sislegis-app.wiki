@@ -3,8 +3,10 @@ Na página de produção contém apenas um include de javascript (all.js) onde e
 
 As ferramentas necessárias para a execução estão descritas no package.json do NodeJS.
 
-```apt-get updade
-apt-get install nodejs```
+```
+apt-get updade
+apt-get install nodejs
+```
 
 Na pasta do projeto deve ser executado:
 
