@@ -9,11 +9,8 @@ As ferramentas necessárias para a execução estão descritas no package.json d
 
 Na pasta do projeto deve ser executado:
 
-```
-
-npm install
+```npm install
 
 bower install
 
-gulp
-```
+gulp```
